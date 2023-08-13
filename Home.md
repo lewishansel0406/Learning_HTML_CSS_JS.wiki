@@ -1,0 +1,2 @@
+Welcome to the "Learning_HTML_CSS_JS" wiki!
+This repository is my practice repository for practicing HTML, CSS and JS. Please note that any of the code files are made from referring online sources from the World Wide Web in part or in full.
